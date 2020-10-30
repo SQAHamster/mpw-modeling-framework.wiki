@@ -2,6 +2,18 @@
 
 ## Architecture
 
+### Follow the ViewModel pattern with presenter
+
+* the ViewModel pattern (compared to MVVM) is a powerful way to decouple the UI framework
+    * while allowing well-defined testing possibilities
+* BUT: MVVM allows to mix UI logic with the ViewModel in one class
+    * this is not desired, since implemented observer in a ViewModel with multiple fields can simply make up hundreds of LOC
+    * General rule: extract the UI logic into separate classes Controller / Presenter
+* Presenter has the responsibility to fill the ViewModel
+* Controller has the event handling code
+* the three parts ViewModel, Presenter and Controller build a unit and through a factory they are used like a black-box
+    * so from outside it looks like the MVVM pattern
+
 ### Separate generated code and manual code by inheritance
 
 Generate abstract classes and one-time stubs in a sub-package "*.impl".
