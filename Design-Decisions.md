@@ -1,5 +1,17 @@
 # Design Decisions
 
+## Code generation
+
+### Tooling
+
+* use EMF / Ecore to model class diagrams
+* use Xpand to generate code
+* use QVTo to perform model2model transformations
+* use Henshin to model necessary transformations to realize commands (= modifying behavior)
+    * e.g. move the hamster
+* use Xtext to build a simple OCL-like query language to realize constraints (queries and pre-/post-conditions)
+    * e.g. checking if the front cell is clear
+
 ## Architecture
 
 ### Follow the ViewModel pattern with separate Controller/Presenter classes
@@ -14,12 +26,16 @@
 * the three parts ViewModel, Presenter and Controller build a unit and through a factory they are used like a black-box
     * so from outside it looks like the MVVM pattern
 
+***
+
 ### Separate generated code and manual code by inheritance
 
 Generate abstract classes and one-time stubs in a sub-package "*.impl".
 
 * this is a typical approach to handle this problem
 * no need for protection-regions, which can be cumbersome in version handling
+
+***
 
 ### Undo / Redo
 
@@ -53,3 +69,5 @@ The entity model is enriched by primitive commands like _SetPropery_, _AddEntity
 * transaction points have to be regarded (one undo shall cover multiple primitives)
 
 **Decision**: Use option B, since it is easier to support also init-commands.
+
+***
