@@ -2,6 +2,13 @@
 
 ## Architecture
 
+### Separate generated code and manual code by inheritance
+
+Generate abstract classes and one-time stubs in a sub-package "*.impl".
+
+* this is a typical approach to handle this problem
+* no need for protection-regions, which can be cumbersome in version handling
+
 ### Undo / Redo
 
 #### Option A: Complex Undo
