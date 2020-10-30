@@ -2,7 +2,7 @@
 
 ## Architecture
 
-### Follow the ViewModel pattern with presenter
+### Follow the ViewModel pattern with separate Controller/Presenter classes
 
 * the ViewModel pattern (compared to MVVM) is a powerful way to decouple the UI framework
     * while allowing well-defined testing possibilities
