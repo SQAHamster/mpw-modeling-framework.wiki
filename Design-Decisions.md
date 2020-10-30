@@ -51,3 +51,5 @@ The entity model is enriched by primitive commands like _SetPropery_, _AddEntity
 
 * entity model has to be enriched, primitive commands have to be implemented
 * transaction points have to be regarded (one undo shall cover multiple primitives)
+
+**Decision**: Use option B, since it is easier to support also init-commands.
