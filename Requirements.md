@@ -1,3 +1,19 @@
+The requirements for this project are categorized as follow:
+
+**API**: Specify requirements for the final simulator API which is used by clients like students.
+
+**PLT**: Specify platform requirements of the final simulator like the portability to Java and C++.
+
+**HCMD**: Specify concrete Hamster commands to control the hamster in the simulation world.
+
+**TCMD**: Specify concrete Territory commands to build the territory and its tile contents.
+
+**HQRY**: Specify concrete Hamster or Territory queries to query information about the simulation state.
+
+**MDE**: Specify requirements for the Model-Driven Engineering approach to develop the hamster-simulation.
+
+**NONF**: Specify non-functional requirements.
+
 | ID       | Requirement                                                                                | User Story                                                                                                                       | Importance   | Notes                                    |
 |----------|--------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------|--------------|------------------------------------------|
 | API-010  | Generated Hamster-API shall be compatible to the RSS-Simulator                             | As a student I want to use the existing RSS-Examples with the new simulator.                                                     | SHOULD HAVE  |                                          |
