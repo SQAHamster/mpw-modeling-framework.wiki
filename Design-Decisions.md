@@ -16,12 +16,13 @@
 
 ### Follow the ViewModel pattern with separate Controller/Presenter classes
 
+`TBD`: do not use the name "Controller" but instead "ViewInput"
+
 * the ViewModel pattern (compared to MVVM) is a powerful way to decouple the UI framework
     * while allowing well-defined testing possibilities
 * BUT: MVVM allows to mix UI logic with the ViewModel in one class
     * this is not desired, since implemented observer in a ViewModel with multiple fields can simply make up hundreds of LOC
     * General rule: extract the UI logic into separate classes Controller / Presenter
-    * `TODO`: do not use the name "Controller" but instead "ViewInput"
 * Presenter has the responsibility to fill the ViewModel
 * Controller has the event handling code
 * the three parts ViewModel, Presenter and Controller build a unit and through a factory they are used like a black-box
@@ -69,6 +70,6 @@ The entity model is enriched by primitive commands like _SetPropery_, _AddEntity
 * entity model has to be enriched, primitive commands have to be implemented
 * transaction points have to be regarded (one undo shall cover multiple primitives)
 
-**Decision**: Use option A, since there is no need to undo init-commands and the reverse of non-init Henshin-Commands for undo is quite simple.
+**Decision**: Use option A, since there is no need to undo init-commands and the reverse of non-init Henshin-Commands for undo is relatively simple. The advantage of not enriching the entity model and getting a more understandable design is more desired.
 
 ***
