@@ -1,3 +1,25 @@
+## MDE Approach
+
+* All needed Commands are relatively simple and can be expressed with simple graph-transformations
+* There is always a “this” object, from where the matching can start
+    * by an Actor like Hamster
+    * or by the Territory
+* There is max. one PAC with a one-to-many relation
+* There are multiple PACs with simple one-to-one relations
+* There are only NACs with one-to-one relations
+* There are simple attribute PACs needed, for direction or location checks
+* There is only one match per rule required
+    * any non-determinism is solved by returning the first match
+* The graph-transformations are DAGs
+ 
+## Roles
+
+**student**: a client which primarily uses the public Hamster-API to control the hamster in the grid-based world. For this only the “black-box” API is used.
+
+**developer**: a programmer or modeler of the available Commands or Queries of the simulator. For this the internal API has to be available to have full control to the simulation model.
+
+## Requirements
+
 The requirements for this project are categorized as follow:
 
 **API**: Specify requirements for the final simulator API which is used by clients like students.
