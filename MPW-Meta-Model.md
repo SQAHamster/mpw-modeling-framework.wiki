@@ -36,19 +36,24 @@ _Example Hamster-Simulation_: `Grain` or `Wall`.
 
 # Commands
 
-## CommandStack
+## Command
 
-`TODO`
+Defines the basic type for `GameCommand` or `EditorCommand` which represent behavior which can be executed.
+Commands are processed in context of an `Actor` or the `Stage`.
+
+## GameCommandStack
+
+Tracks the executed `GameCommand`s which allow to undo and redo their behavior.
 
 ## GameCommand
 
-Defines the basic type of a command which can be processed by an `Actor` or the `Stage`.
+Define processed by an `Actor` or the `Stage`.
 It provides the ability to: _execute_, _undo_ or _redo_.
 
-_Example Hamster-Simulation_: `TODO`
+_Example Hamster-Simulation_: `Move`, `PickGrain`, `PutGrain` or `TurnLeft`.
 
 ## EditorCommand
 
-A special sub-type of `GameCommand` which is **not undoable** and usually allows to initialize the entities.
+A special type of commands which is **not undoable** and usually performs the initialization of entities.
 
-_Example Hamster-Simulation_: `TODO`
+_Example Hamster-Simulation_: `InitTerritory` or `InitHamster`.
