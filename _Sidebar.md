@@ -7,3 +7,5 @@
 [Requirements](https://github.com/Fumapps/poly-hamster-simulator/wiki/Requirements)
 
 * [Features](https://github.com/Fumapps/poly-hamster-simulator/wiki/Features)
+
+[Glossary](https://github.com/Fumapps/poly-hamster-simulator/wiki/Glossary)
