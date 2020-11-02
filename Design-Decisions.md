@@ -14,19 +14,18 @@
 
 ## Architecture
 
-### Follow the ViewModel pattern with separate Controller/Presenter classes
-
-`TBD`: do not use the name "Controller" but instead "ViewInput"
+### Follow the Model-View-ViewModel pattern with separate Presenter classes
 
 * the ViewModel pattern (compared to MVVM) is a powerful way to decouple the UI framework
     * while allowing well-defined testing possibilities
-* BUT: MVVM allows to mix UI logic with the ViewModel in one class
+* But: MVVM allows to mix UI logic with the ViewModel in one class
     * this is not desired, since implemented observer in a ViewModel with multiple fields can simply make up hundreds of LOC
-    * General rule: extract the UI logic into separate classes Controller / Presenter
+    * Rule for this project: extract the UI logic into separate Presenter class
+    * keep the ViewModel as an observable data-structure
 * Presenter has the responsibility to fill the ViewModel
-* Controller has the event handling code
-* the three parts ViewModel, Presenter and Controller build a unit and through a factory they are used like a black-box
-    * so from outside it looks like the MVVM pattern
+* Presenter receives the user input / UI-event handling (might be separated into a further UI-Controller class)
+    * for this it inherits a ViewInput interface
+    * this allows later composition to multi-ViewInputs or to distribute the ViewInput over web via proxy/stub
 
 ***
 
