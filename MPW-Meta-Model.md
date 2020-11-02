@@ -2,6 +2,10 @@
 
 # Entity Types
 
+## MiniProgrammingWorld
+
+Represents the root class of the world. It contains the `Stage` and the `CommandStack`.
+
 ## Stage
 
 Represents the 2D grid-based world which consists of `Tile`s.
