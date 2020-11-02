@@ -26,3 +26,10 @@ An actor provides the typical commands to control the game state like movement.
 Additionally it provides several queries to obtain game state information.
 
 _Example Hamster-Simulation_: `Hamster` with `Move`, `PickGrain`, `PutGrain` or `TurnLeft` commands and `FrontIsClear`, `MouthEmpty`, `Direction`, or `Location` queries.
+
+## Prop
+
+Represents a requisite on the `Stage` which has no own commands.
+A prop can have the ability to block a `Tile`, so no `Actor` is able to move on it.
+
+_Example Hamster-Simulation_: `Grain` or `Wall`.
