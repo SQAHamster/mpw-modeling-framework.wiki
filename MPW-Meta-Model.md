@@ -1,6 +1,6 @@
-# Entity Types
-
 ![MPW meta model](https://github.com/Fumapps/poly-hamster-simulator/blob/master/de.unistuttgart.iste.modeling.mpw/model/mpw%20class%20diagram.svg)
+
+# Entity Types
 
 ## Stage
 
@@ -33,3 +33,22 @@ Represents a requisite on the `Stage` which has no own commands.
 A prop can have the ability to block a `Tile`, so no `Actor` is able to move on it.
 
 _Example Hamster-Simulation_: `Grain` or `Wall`.
+
+# Commands
+
+## CommandStack
+
+`TODO`
+
+## GameCommand
+
+Defines the basic type of a command which can be processed by an `Actor` or the `Stage`.
+It provides the ability to: _execute_, _undo_ or _redo_.
+
+_Example Hamster-Simulation_: `TODO`
+
+## EditorCommand
+
+A special sub-type of `GameCommand` which is **not undoable** and usually allows to initialize the entities.
+
+_Example Hamster-Simulation_: `TODO`
