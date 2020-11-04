@@ -11,6 +11,8 @@
     * e.g. move the hamster
 * use Xtext to build a simple OCL-like query language to realize constraints (queries and pre-/post-conditions)
     * e.g. checking if the front cell is clear
+* in target-simulator project use Maven
+    * Motivation: already used in RSS-hamster-simulator, works good with current infrastructure
 
 ## Architecture
 
@@ -69,6 +71,6 @@ The entity model is enriched by primitive commands like _SetPropery_, _AddEntity
 * entity model has to be enriched, primitive commands have to be implemented
 * transaction points have to be regarded (one undo shall cover multiple primitives)
 
-**Decision**: Use option A, since there is no need to undo init-commands and the reverse of non-init Henshin-Commands for undo is relatively simple. The advantage of not enriching the entity model and getting a more understandable design is more desired.
+**Decision**: Use option B, since the possibility to create an Editor-UI shall not be blocked, which shall provide init-Undo/Redo.
 
 ***
