@@ -1,6 +1,16 @@
+# Entity Types
+
 ![MPW meta model](https://github.com/Fumapps/poly-hamster-simulator/blob/master/de.unistuttgart.iste.modeling.mpw/model/export/mpw%20class%20diagram.svg)
 
-# Entity Types
+## Entity
+
+Base class of an entity which defines property modifications. It makes use of `ValueUnion`s to provide a reflection-like possibility to set values by property-names.
+
+Note: In Java it can be simply realized by reflection, but in languages like C++ not.
+
+### ValueUnion
+
+Represents an union of a value. It can be a primitive value like integers, booleans or strings. Alternatively it can be a reference/pointer.
 
 ## MiniProgrammingWorld
 
@@ -40,24 +50,37 @@ _Example Hamster-Simulation_: `Grain` or `Wall`.
 
 # Commands
 
+![MPW meta model](https://github.com/Fumapps/poly-hamster-simulator/blob/master/de.unistuttgart.iste.modeling.mpw/model/export/command%20class%20diagram.svg)
+
 ## Command
 
-Defines the basic type for `GameCommand` or `EditorCommand` which represent behavior which can be executed.
-Commands are processed in context of an `Actor` or the `Stage`.
-
-## GameCommandStack
-
-Tracks the executed `GameCommand`s which allow to undo and redo their behavior.
-
-## GameCommand
-
-Define processed by an `Actor` or the `Stage`.
+Defines the basic type for `PrimitiveCommand` or `CompositeCommand` which represent behavior which can be executed.
 It provides the ability to: _execute_, _undo_ or _redo_.
 
-_Example Hamster-Simulation_: `Move`, `PickGrain`, `PutGrain` or `TurnLeft`.
+Commands are processed in context of an `Actor` or the `Stage`.
 
-## EditorCommand
+## CommandStack
 
-A special type of commands which is **not undoable** and usually performs the initialization of entities.
+Tracks the executed `Command`s which allow to undo and redo their behavior.
 
-_Example Hamster-Simulation_: `InitTerritory` or `InitHamster`.
+## PrimitiveCommand
+
+Defines a primitive command which can set, add or removes values regarding to a property of an `Entity`.
+
+### AddEntityCommand
+
+A primitive command which adds an entity to a collection property.
+
+### SetPropertyCommand
+
+A primitive command which sets a generic value (`ValueUnion`) to a property.
+
+### RemoveEntityCommand
+
+A primitive command which removes an entity from a collection property.
+
+## CompositeCommand
+
+A more complex type of commands which makes use of multiple sub-commands. Usually the sub-commands are `PrimitiveCommand`s.
+
+_Example Hamster-Simulation_: Game commands: `Move`, `PickGrain`, `PutGrain` or `TurnLeft`. Editor commands: `InitTerritory` or `InitHamster`.
