@@ -2,16 +2,6 @@
 
 ![MPW meta model](https://github.com/Fumapps/poly-hamster-simulator/blob/master/de.unistuttgart.iste.modeling.mpw/model/export/mpw%20class%20diagram.svg)
 
-## Entity
-
-Base class of an entity which defines property modifications. It makes use of `ValueUnion`s to provide a reflection-like possibility to set values by property-names.
-
-Note: In Java it can be simply realized by reflection, but in languages like C++ not.
-
-### ValueUnion
-
-Represents an union of a value. It can be a primitive value like integers, booleans or strings. Alternatively it can be a reference/pointer.
-
 ## MiniProgrammingWorld
 
 Represents the root class of the world. It contains the `Stage` and the `CommandStack`.
@@ -51,6 +41,16 @@ _Example Hamster-Simulation_: `Grain` or `Wall`.
 # Commands
 
 ![MPW meta model](https://github.com/Fumapps/poly-hamster-simulator/blob/master/de.unistuttgart.iste.modeling.mpw/model/export/command%20class%20diagram.svg)
+
+## Entity
+
+Base class of an entity which defines property modifications used by commands. It makes use of `ValueUnion`s to provide a reflection-like possibility to set values by property-names.
+
+Note: In Java it can be simply realized by reflection, but in languages like C++ not.
+
+### ValueUnion
+
+Represents an union of a value. It can be a primitive value like integers, booleans or strings. Alternatively it can be a reference/pointer.
 
 ## Command
 
