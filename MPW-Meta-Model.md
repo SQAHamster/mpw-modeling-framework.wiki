@@ -11,15 +11,21 @@ Represents the root class of the world. It contains the `Stage` and the `Command
 Represents the 2D grid-based world which consists of `Tile`s.
 A stage is able to process commands, e.g. to initialize the tiles.
 
+_Inherits_: `Entity` from command-package.
+
 _Example Hamster-Simulation_: Inherited by `Territory` which can contain `Grain`s, `Wall`s and `Hamster`s.
 
 ## Tile
 
 Represents one place on the 2D grid and defines a unique `Location`, which stores the column and row indices.
 
+_Inherits_: `Entity` from command-package.
+
 ## TileContent
 
 Represents a component which might be placed on a `Tile`.
+
+_Inherits_: `Entity` from command-package.
 
 _Example Hamster-Simulation_: `Grain`, `Wall` or `Hamster`.
 
