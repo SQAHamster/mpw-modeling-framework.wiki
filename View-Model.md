@@ -1,4 +1,6 @@
-![MPW meta model](https://github.com/Fumapps/poly-hamster-simulator/blob/master/de.unistuttgart.iste.modeling.mpw/model/export/viewmodel%20class%20diagram.svg)
+![View model](https://github.com/Fumapps/poly-hamster-simulator/blob/master/de.unistuttgart.iste.modeling.mpw/model/export/viewmodel%20class%20diagram.svg)
+
+![Hamster view model](https://github.com/Fumapps/poly-hamster-simulator/blob/master/de.unistuttgart.iste.modeling.mpw/model/export/hamsterviewmodel%20class%20diagram.svg)
 
 # View Model Types
 
