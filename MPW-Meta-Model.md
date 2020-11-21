@@ -1,6 +1,6 @@
 # Entity Types
 
-![MPW meta model](https://github.com/Fumapps/poly-hamster-simulator/blob/master/de.unistuttgart.iste.modeling.mpw/model/export/mpw%20class%20diagram.svg)
+![MPW meta model](https://github.com/Fumapps/poly-hamster-simulator/blob/master/de.unistuttgart.iste.sqa.mpw.modeling.mpw/model/export/mpw%20class%20diagram.svg)
 
 ## MiniProgrammingWorld
 
@@ -46,7 +46,7 @@ _Example Hamster-Simulation_: `Grain` or `Wall`.
 
 # Commands
 
-![MPW meta model](https://github.com/Fumapps/poly-hamster-simulator/blob/master/de.unistuttgart.iste.modeling.mpw/model/export/command%20class%20diagram.svg)
+![MPW meta model](https://github.com/Fumapps/poly-hamster-simulator/blob/master/de.unistuttgart.iste.sqa.mpw.modeling.mpw/model/export/command%20class%20diagram.svg)
 
 ## Entity
 
