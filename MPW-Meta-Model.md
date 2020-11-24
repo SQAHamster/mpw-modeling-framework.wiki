@@ -50,7 +50,7 @@ _Example Hamster-Simulation_: `Grain` or `Wall`.
 
 ## Entity
 
-Base class of an entity which defines property modifications used by commands. It makes use of `ValueUnion`s to provide a reflection-like possibility to set values by property-names.
+Base class of an entity which defines property modifications used by commands. It makes use of `Object`s to provide a reflection-like possibility to set values by property-names.
 
 Note: In Java it can be simply realized by reflection, but in languages like C++ not.
 
@@ -79,7 +79,7 @@ A primitive command which adds an entity to a collection property.
 
 ### SetPropertyCommand
 
-A primitive command which sets a generic value (`ValueUnion`) to a property.
+A primitive command which sets a generic value (`Object`) to a property.
 
 ### RemoveEntityCommand
 
