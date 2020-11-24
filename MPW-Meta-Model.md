@@ -54,9 +54,9 @@ Base class of an entity which defines property modifications used by commands. I
 
 Note: In Java it can be simply realized by reflection, but in languages like C++ not.
 
-### ValueUnion
+### Object
 
-Represents an union of a value. It can be a primitive value like integers, booleans or strings. Alternatively it can be a reference/pointer.
+Represents a base type of any value. In java this is simply the type `java.lang.Object`. In C++ this may be an union of possible values: it can be a primitive value like integers, booleans or strings. Alternatively it can be a reference/pointer.
 
 ## Command
 
