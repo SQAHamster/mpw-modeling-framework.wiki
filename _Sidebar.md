@@ -10,4 +10,6 @@
 
 * [Features](https://github.com/Fumapps/poly-hamster-simulator/wiki/Features)
 
+[Problem Solving](https://github.com/Fumapps/poly-hamster-simulator/wiki/Problem-Solving)
+
 [Glossary](https://github.com/Fumapps/poly-hamster-simulator/wiki/Glossary)
