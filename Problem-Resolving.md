@@ -10,8 +10,12 @@ The applied solutions / workarounds are stated.
 **Soluation:** Give the MWE2 Workflow more information, e.g. an uri-mapping
 
 ```
-		uriMap = {
-			from = "platform:/plugin/de.unistuttgart.iste.sqa.mpw.modeling.mpw/model/MiniProgrammingWorld.ecore"
-			to = "platform:/resource/de.unistuttgart.iste.sqa.mpw.modeling.mpw/model/MiniProgrammingWorld.ecore"
-		}
+bean = org.eclipse.emf.mwe.utils.StandaloneSetup { 
+    platformUri="${rootPath}"
+    scanClassPath = true
+    uriMap = {
+        from = "platform:/plugin/de.unistuttgart.iste.sqa.mpw.modeling.mpw/model/MiniProgrammingWorld.ecore"
+        to = "platform:/resource/de.unistuttgart.iste.sqa.mpw.modeling.mpw/model/MiniProgrammingWorld.ecore"
+    }
+}
 ```
