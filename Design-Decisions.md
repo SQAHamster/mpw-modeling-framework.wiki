@@ -108,3 +108,8 @@ Like the common method to depend on GoogleTest or Boost, the sources are cloned 
 **Drawbacks**
 
 * Build time increases
+
+
+**Decision**: Use option B, since with CMake it is easy to integrate the dependency via sources. Also, the MPW Simulator Framework isn't large, so the build times won't increase significantly.
+
+***
