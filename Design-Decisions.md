@@ -74,3 +74,37 @@ The entity model is enriched by primitive commands like _SetPropery_, _AddEntity
 **Decision**: Use option B, since the possibility to create an Editor-UI shall not be blocked, which shall provide init-Undo/Redo.
 
 ***
+
+### C++ Dependency Management
+
+The C++ simulator needs to retrieve the C++ MPW Simulator framework as a dependency.
+For this, two ways can be used, which will be compared in the following.
+
+#### Option A: Prebuilt binaries
+
+The MPW framework is published as an executable, and then retrieved in the right variant for the local system.
+
+**Advantages**
+
+* No recompile of the dependency code necessary
+* More "natural" way of dependency management
+
+**Drawbacks**
+
+* The local platform and compiler settings have to be compatible to the prebuilt executables, which is not always easy to ensure
+* It is hard to prebuild all these artifacts, since the build process needs to be performed on all platforms for every deploy (Windows, MacOS, Linux, ...)
+* Since the MPWs deal with learning, the dependency is only a blackbox without sources. The sources have to be attached separately to allow students to dive into internals.
+
+#### Option B: Clone and build sources locally
+
+Like the common method to depend on GoogleTest or Boost, the sources are cloned / downloaded and built locally with the same compiler like the target project.
+
+**Advantages**
+
+* No need for prebuilding artifacts for a wide range of platforms
+* CMake has built in support, if the dependency project also is build with CMake (which is the case for MPW Simulator Framework)
+* The sources are automatically available for students, which allows to navigate to the cpp files
+
+**Drawbacks**
+
+* Build time increases
