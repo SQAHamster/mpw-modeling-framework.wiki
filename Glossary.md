@@ -11,3 +11,7 @@ Model-Driven-Engineering: Process to develop software, where models (graphical o
 #### MVVM
 
 Model-View-ViewModel: Pattern originally designed by Microsoft to structure the UI-development with modern UI-frameworks. The idea is to use data binding mechanisms in a ViewModel to represent the visible parts of the UI and keep the View relatively dumb by only binding to it.
+
+#### Primitive Type
+
+The term "primitive type" includes integers, floats, boolean values or strings in context of this project.
