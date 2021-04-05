@@ -133,7 +133,8 @@ For each out-parameter a variable on the command class is introduced. It will be
 
 **Drawbacks**
 
-* Semantics change a little, since no Unit can now work on the variables as a copy
+* Semantics change, since no Unit can now work on the variables as a copy
+* all out parameters with same name have to carry the same type
 
 #### Option B: Return based Variables
 
@@ -154,14 +155,15 @@ Introduces global variables like Option A, but makes a copy of the value before 
 
 **Advantages**
 
-* Same semantics like in henshin
+* Can handle semantics like in henshin, if types of parameters with same name are equal
 * More simple than B
 * Can be implemented in both C++ and Java the same way
 
 **Drawbacks**
 
 * More complex than A
+* all out parameters with same name have to carry the same type
 
-**Decision**: Use option C, since the semantics of local units has to be supported.
+**Decision**: Use option C, since the semantics of local units has to be supported. Different type for same-named parameters are not required.
 
 ***
