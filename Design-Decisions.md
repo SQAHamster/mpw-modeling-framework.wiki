@@ -113,3 +113,41 @@ Like the common method to depend on GoogleTest or Boost, the sources are cloned 
 **Decision**: Use option B, since with CMake it is easy to integrate the dependency via sources. Also, the MPW Simulator Framework isn't large, so the build times won't increase significantly.
 
 ***
+
+### Henshin handling of out parameters
+
+For an efficient initTerritory (or other init<Stage>) the `next` tile and `firstInRow` tile are explicitly stored in variables.
+Henshin does not know about global variables, but the handling of out/inout parameters.
+This way, these "variables" are passed from unit to unit to avoid costly searches for an obvious next tiles.
+
+The design question is, how this is implemented in the generated code.
+
+#### Option A: Global Variables on Command-Class level
+
+For each out-parameter a variable on the command class is introduced. It will be refered by each unit which has a _out_ or _inout_ parameter with the same name.
+
+**Advantages**
+
+* Simple implementation
+* Can handle multiple out parameters easily
+
+**Drawbacks**
+
+* Semantics change a little, since no Unit can now work on the variables as a copy
+
+#### Option B: Return based Variables
+
+Like the semantics of the out parameters, they are returned back from a method.
+
+**Advantages**
+
+* Same semantics like in henshin
+* most powerful
+
+**Drawbacks**
+
+* Multiple out-parameters are more difficult to implement in some languages like Java
+
+**Decision**: ?
+
+***
