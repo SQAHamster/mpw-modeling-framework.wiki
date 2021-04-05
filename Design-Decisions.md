@@ -148,6 +148,20 @@ Like the semantics of the out parameters, they are returned back from a method.
 
 * Multiple out-parameters are more difficult to implement in some languages like Java
 
-**Decision**: ?
+#### Option C: Global Variables on Command-Class level with Retainment
+
+Introduces global variables like Option A, but makes a copy of the value before calling sub-units and restores the value, if the value shall not change.
+
+**Advantages**
+
+* Same semantics like in henshin
+* More simple than B
+* Can be implemented in both C++ and Java the same way
+
+**Drawbacks**
+
+* More complex than A
+
+**Decision**: Use option C, since the semantics of local units has to be supported.
 
 ***
