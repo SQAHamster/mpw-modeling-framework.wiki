@@ -164,6 +164,6 @@ Introduces global variables like Option A, but makes a copy of the value before 
 * More complex than A
 * all out parameters with same name have to carry the same type
 
-**Decision**: Use option C, since the semantics of local units has to be supported. Different type for same-named parameters are not required.
+**Decision**: Use option B, since the semantics of local units has to be supported. In Java a simple `OutParameter<T>` wrapper can be used to achieve the semantics of multiple output parameters.
 
 ***
