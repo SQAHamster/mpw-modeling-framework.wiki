@@ -1,6 +1,6 @@
 ## Architecture
 
-![Architecture](https://github.com/Fumapps/mpw-modeling-framework/raw/master/documentation/graphics/architecture.svg)
+![Architecture](https://github.com/SQAHamster/mpw-modeling-framework/raw/master/documentation/graphics/architecture.svg)
 
 The **Simulator Core Model** represents the main component, where most of code is generated and modeled behavior is integrated.
 It provides an API for clients to create games, build stages or interact with actors by their commands and queries.
@@ -26,7 +26,7 @@ Through a delay mechanism, called commands on the core are processed with a dela
 
 ## MPW Modeling Framework Modules
 
-![Modules](https://github.com/Fumapps/mpw-modeling-framework/raw/master/documentation/graphics/modules.svg)
+![Modules](https://github.com/SQAHamster/mpw-modeling-framework/raw/master/documentation/graphics/modules.svg)
 
 The modules are implemented in Eclipse using the emf framework and are structured to be deployed as an OSGi component.
 The structure is oriented on the best-practice layout for publishing with Tycho by using sub-folders named _bundles_, _features_ and _releng_.
@@ -46,7 +46,7 @@ For generation, primarily the two modules `generator.cpp` and `generator.java` a
 They contain Xpand and Xtend code to generate the intermediate models after executing transformation rules into concrete code.
 To share common generation logic, a further module `generator.utils` is defined, which is omitted in the figure for simplicity.
 
-Another relevant component is represented by the `querydsl` module (https://github.com/Fumapps/mpw-modeling-querydsl), which defines the concrete and abstract syntax of the Query-DSL, which is used to model queries and constraints.
+Another relevant component is represented by the `querydsl` module (https://github.com/SQAHamster/mpw-modeling-querydsl), which defines the concrete and abstract syntax of the Query-DSL, which is used to model queries and constraints.
 It is deployed as a separate OSGi bundle with its own modularization structure.
 The `transformation` module imports `querydsl` to operate on these input models.
 The next modules are mainly used for deployment of the plugins projects.
