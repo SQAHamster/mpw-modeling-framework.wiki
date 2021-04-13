@@ -1,4 +1,4 @@
-![View model](https://github.com/Fumapps/mpw-modeling-framework/blob/master/bundles/de.unistuttgart.iste.sqa.mpw.modeling.mpw/model/export/viewmodel%20class%20diagram.svg)
+![View model](https://github.com/SQAHamster/mpw-modeling-framework/blob/master/bundles/de.unistuttgart.iste.sqa.mpw.modeling.mpw/model/export/viewmodel%20class%20diagram.svg)
 
 `GameViewPresenter` implements the interface `GameViewInput`, which defines several input operations used to perform interactions with the UI.
 The first four operations `playClicked`, `pauseClicked`, `undoClicked` and `redoClicked` are event-handlers for clicking on buttons.
