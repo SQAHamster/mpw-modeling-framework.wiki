@@ -46,7 +46,7 @@ _Example Hamster-Simulation_: `Grain` or `Wall`.
 
 # Commands
 
-![MPW meta model](https://github.com/Fumapps/mpw-modeling-framework/blob/master/bundles/de.unistuttgart.iste.sqa.mpw.modeling.mpw/model/export/command%20class%20diagram.svg)
+![MPW meta model](https://github.com/SQAHamster/mpw-modeling-framework/blob/master/bundles/de.unistuttgart.iste.sqa.mpw.modeling.mpw/model/export/command%20class%20diagram.svg)
 
 ## Entity
 
