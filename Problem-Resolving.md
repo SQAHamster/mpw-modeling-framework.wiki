@@ -31,3 +31,18 @@ bean = org.eclipse.emf.mwe.utils.StandaloneSetup {
 **Example:** Hamster.ecore imports MPW.ecore with "platform:/resource" (aka. "../.."), but Henshin uses it from registry via NS-URI or "platform:/plugin".
 **Reason:** It seems, that Henshin can only recognize cross-references (like inheritance) between ecores correctly, if the same URI sytnax is applied.
 **Solution:** Ensure that in the Ecore file, the cross-references to the parent Ecore are equal to the Henshin one.
+
+## Debug Locally built Framework
+
+Since the local "mvn install" does not correctly deploy the mpw-framework to $MAVEN_HOME/p2/osgi, we can use a locally built mpw-framework in a concrete modeling environment another way:
+
+* build the MPW framework with "mvn package"
+* copy the path to the releng updatesite target/repository path
+* enter it in the target enviroment as a target site:
+
+```
+    	<location includeAllPlatforms="false" includeConfigurePhase="true" includeMode="planner" includeSource="true" type="InstallableUnit">
+        	<repository location="file:///D:/Workspace/tipmin/mpw-modeling-framework/releng/de.unistuttgart.iste.sqa.mpw.updatesite/target/repository"/>
+        	<unit id="de.unistuttgart.iste.sqa.mpw.feature.feature.group" version="0.0.0"/>
+    	</location>
+```
